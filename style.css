@@ -1,0 +1,95 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: blue;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background-color: #cbe0f5;
+    padding: 40px 20px;
+    text-align: center;
+    padding: 30px;
+}
+header h1 {
+    margin: 0;
+    font-size: 50px;
+    color: black;
+}
+header p {
+    font-size: 20px;
+    color: #353535;
+    margin: 0px 0;
+}
+header img {
+    width: 300px;
+    height: 300px;
+    border-radius:10%;
+    border: 5px solid #fff;
+    margin-top: 10px;
+}
+.div {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+h2 {
+    color: #4a4a4a;
+    font-size: 2em;
+    margin: 10px;
+    text-align: center;
+}
+section p {
+    font-size: 1.1em;
+    color: #555;
+    text-align: justify;
+}
+#social {
+    text-align: center;
+    background-color: white;
+    padding: 30px 20px;
+}
+#social a {
+    padding: 6px 30px;
+    margin-right: 10px;
+    margin-left: 10px;
+    background-color: blue;
+    color: #fff;
+    text-decoration: none;
+}
+#social a:hover {
+    background-color: black;
+    color: white;
+}
+footer {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+footer p {
+        margin: 0;
+    color: #666;
+}
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 20px;
+    }
+    header img {
+        width: 120px;
+        height: 120px;
+    }
+    section {
+        padding: 20px;
+    }
+    #social a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+    
